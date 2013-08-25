@@ -1,3 +1,3 @@
-xvfb-run --server-args="-screen 0, 1024x768x24"
+sudo apt-get install python-qt4 libqt4-webkit xvfb-run
 
-apt-get install gir1.2-webkit-3.0 
+xvfb-run --server-args="-screen 0, 1024x768x24"
