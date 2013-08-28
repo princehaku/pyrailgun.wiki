@@ -11,15 +11,21 @@ http://www.riverbankcomputing.co.uk/software/pyqt/download/
 
 使用方式
 
-`
+
             "action": "fetcher",
+
             "url": "http://s.weibo.com/weibo/淘宝&xsort=time&page=${1,1}",
+
             "timeout": 10,
+
             "webkit": true,
+
             "delay" : 3,
+
             "subaction": [
+
             ]
-`
+
 
 必须的参数
 
