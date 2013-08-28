@@ -8,6 +8,8 @@
 
 * css选择器的dom节点抓取
 
+* [使用webkit内核抓取网页](https://github.com/princehaku/pyrailgun/wiki/使用webkit内核抓取网页)
+
 
 安装
 
@@ -24,7 +26,5 @@
 * [WebKit抓取] (https://github.com/princehaku/pyrailgun/blob/master/demo/webkit.json)
 
 FAQ
-
-* [使用webkit内核抓取网页](https://github.com/princehaku/pyrailgun/wiki/使用webkit内核抓取网页)
 
 * [在没有X的服务器上运行webkit内核抓取](https://github.com/princehaku/pyrailgun/wiki/在没有X的服务器上运行webkit内核抓取)
