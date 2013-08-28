@@ -4,7 +4,9 @@
 
 * 支持python源生dist定义抓取任务
 
-* 支持通配符标记和过程参数传递
+* [支持通配符](https://github.com/princehaku/pyrailgun/wiki/通配符支持)和[过程参数传递](https://github.com/princehaku/pyrailgun/wiki/过程参数传递)
+
+* css选择器的dom节点抓取
 
 
 安装
