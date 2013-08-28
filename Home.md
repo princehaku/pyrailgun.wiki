@@ -15,6 +15,8 @@
 
 例子
 
+* [快速入门] (https://github.com/princehaku/pyrailgun/wiki/简单使用说明)
+
 FAQ
 
 * [使用webkit内核抓取网页](https://github.com/princehaku/pyrailgun/wiki/使用webkit内核抓取网页)
