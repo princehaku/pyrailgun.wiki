@@ -17,6 +17,12 @@
 
 * [快速入门] (https://github.com/princehaku/pyrailgun/wiki/简单使用说明)
 
+* [复杂点的例子] (https://github.com/princehaku/pyrailgun/blob/master/demo/basic.yaml)
+
+* [预定义变量] (https://github.com/princehaku/pyrailgun/blob/master/demo/bing.json)
+
+* [WebKit抓取] (https://github.com/princehaku/pyrailgun/blob/master/demo/webkit.json)
+
 FAQ
 
 * [使用webkit内核抓取网页](https://github.com/princehaku/pyrailgun/wiki/使用webkit内核抓取网页)
