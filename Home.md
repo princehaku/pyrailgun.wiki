@@ -1,6 +1,6 @@
 功能
 
-* 支持从json，yaml文件读取抓取任务
+* 支持从[json](https://github.com/princehaku/pyrailgun/blob/master/demo/bing.json)，[yaml](https://github.com/princehaku/pyrailgun/blob/master/demo/bing.yaml)文件读取抓取任务
 
 * 支持python源生dist定义抓取任务
 
