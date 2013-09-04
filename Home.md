@@ -13,9 +13,9 @@
 
 安装
 
-* 从pip安装
+* [从pip安装] (https://pypi.python.org/pypi/pyrailgun) `pip install pyrailgun`
 
-* 源码安装
+* 源码安装 `python setup.py install`
 
 
 语法
