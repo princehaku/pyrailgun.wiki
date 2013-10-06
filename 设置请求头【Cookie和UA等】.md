@@ -1,4 +1,4 @@
-fetcher action可以使用标准浏览器发送的header头的cookie字段
+fetcher action可以使用标准浏览器发送的header头
 
 比如
 
@@ -6,7 +6,9 @@ fetcher action可以使用标准浏览器发送的header头的cookie字段
             {
                 "action": "fetcher",
                 "url": "http://s.weibo.com/weibo/淘宝搜索&xsort=time&page=${1,2}",
-                "cookie": "UOR=vip.xunlei.com,widget.weibo.com,www.baidu.com; wvr=5; USRUG=usrmdins41447; ",
+                "headers" : {
+                     "Cookie": "UOR=vip.xunlei.com,widget.weibo.com,www.baidu.com; wvr=5; USRUG=usrmdins41447; "
+                },
                 "timeout": 10,
                 "webkit": true,
 
