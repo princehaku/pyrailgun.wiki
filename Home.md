@@ -36,4 +36,6 @@
 
 其他
 
+* python2.7 是必须的
+
 * [_pages](https://github.com/princehaku/pyrailgun/wiki/_pages)
