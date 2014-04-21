@@ -38,4 +38,4 @@
 
 其他
 
-* [_pages]
+* [_pages](https://github.com/princehaku/pyrailgun/wiki/_pages)
