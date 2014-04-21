@@ -4,7 +4,7 @@
 
 * 支持python源生dist定义抓取任务
 
-* [支持通配符](https://github.com/princehaku/pyrailgun/wiki/通配符支持)和[过程参数传递](https://github.com/princehaku/pyrailgun/wiki/过程参数传递)
+* 和[过程参数传递](https://github.com/princehaku/pyrailgun/wiki/过程参数传递)
 
 * css选择器的dom节点抓取
 
@@ -24,9 +24,11 @@
 
 * [快速入门] (https://github.com/princehaku/pyrailgun/wiki/简单使用说明)
 
-* [复杂点的例子] (https://github.com/princehaku/pyrailgun/blob/master/demo/basic.yaml)
+* [全功能简单例子] (https://github.com/princehaku/pyrailgun/blob/master/demo/basic.json)
 
-* [预定义变量] (https://github.com/princehaku/pyrailgun/blob/master/demo/bing.json)
+* [读取输入变量] (https://github.com/princehaku/pyrailgun/blob/master/demo/bing.json)
+
+* [用通配符抓取多页码数据](https://github.com/princehaku/pyrailgun/wiki/用通配符抓取多页码数据)
 
 * [WebKit抓取] (https://github.com/princehaku/pyrailgun/blob/master/demo/webkit.json)
 
