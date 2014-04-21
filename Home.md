@@ -10,6 +10,8 @@
 
 * [css选择器](https://github.com/princehaku/pyrailgun/wiki/css选择器)
 
+* [使用requests抓取网页](https://github.com/princehaku/pyrailgun/wiki/使用requests抓取网页)
+
 * [使用webkit内核抓取网页](https://github.com/princehaku/pyrailgun/wiki/使用webkit内核抓取网页)
 
 
