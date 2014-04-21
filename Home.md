@@ -2,11 +2,13 @@
 
 * 支持从[json](https://github.com/princehaku/pyrailgun/blob/master/demo/bing.json)文件读取抓取任务
 
-* 支持python源生dist定义抓取任务
+* 支持 python字典数据源方式 定义抓取任务
 
-* 和[过程参数传递](https://github.com/princehaku/pyrailgun/wiki/过程参数传递)
+* [参数暂存和传递功能](https://github.com/princehaku/pyrailgun/wiki/参数传递)
 
-* css选择器的dom节点抓取
+* [css选择器](https://github.com/princehaku/pyrailgun/wiki/css选择器)
+
+* [正则表达式](https://github.com/princehaku/pyrailgun/wiki/正则表达式)
 
 * [使用webkit内核抓取网页](https://github.com/princehaku/pyrailgun/wiki/使用webkit内核抓取网页)
 
