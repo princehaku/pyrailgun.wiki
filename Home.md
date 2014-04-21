@@ -4,11 +4,11 @@
 
 * 支持 python字典数据源方式 定义抓取任务
 
-* [参数暂存和传递功能](https://github.com/princehaku/pyrailgun/wiki/参数传递)
+* [通配符和多页码抓取](https://github.com/princehaku/pyrailgun/wiki/用通配符抓取多页码数据)
+
+* [参数暂存和传递 深度抓取](https://github.com/princehaku/pyrailgun/wiki/参数传递)
 
 * [css选择器](https://github.com/princehaku/pyrailgun/wiki/css选择器)
-
-* [正则表达式](https://github.com/princehaku/pyrailgun/wiki/正则表达式)
 
 * [使用webkit内核抓取网页](https://github.com/princehaku/pyrailgun/wiki/使用webkit内核抓取网页)
 
@@ -29,8 +29,6 @@
 * [全功能简单例子] (https://github.com/princehaku/pyrailgun/blob/master/demo/basic.json)
 
 * [读取输入变量] (https://github.com/princehaku/pyrailgun/blob/master/demo/bing.json)
-
-* [用通配符抓取多页码数据](https://github.com/princehaku/pyrailgun/wiki/用通配符抓取多页码数据)
 
 * [WebKit抓取] (https://github.com/princehaku/pyrailgun/blob/master/demo/webkit.json)
 
