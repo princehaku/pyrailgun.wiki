@@ -6,4 +6,25 @@
         "rule": ".entry_cover .cover_img"
     }
 
-rule定义的方式就是标准css选择器，这里采用的是bs4库
+setField字段用于将中间结果暂存于此
+
+子任务中就可以用${#img}这样的[参数传递]方式进行获取值
+	{
+		"action": "fetcher",
+		"url": "http://www.verycd.com${#src}",
+		"subaction": [
+			{
+
+
+如果我们想获得元素的属性，而非html内容 可以使用"attr": 参数获取属性
+
+如下可以获取a标签的href属性
+    {
+	"attr": "href",
+	"action": "parser",
+	"setField": "src",
+	"pos": 0,
+	"rule": "a"
+    },
+
+rule定义的方式就是标准css选择器，实现采用的是bs4库
