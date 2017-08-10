@@ -4,7 +4,7 @@
 --|--
 ubuntu | sudo apt-get install python-qt4 libqt4-webkit 
 windows | http://www.riverbankcomputing.co.uk/software/pyqt/download/
-mac | brew install python-qt4 libqt4-webkit
+mac | https://sourceforge.net/projects/pyqtx/
 
 
 使用方式
